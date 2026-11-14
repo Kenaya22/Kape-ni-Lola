@@ -46,6 +46,17 @@ jobs:
           python -m pip install --quiet Pillow
           python assets/generate_android_icons.py
 
+      - name: Verify Lola launcher icon
+        run: |
+          echo "=== Android Manifest ==="
+          grep -n 'android:icon\|android:roundIcon' android/app/src/main/AndroidManifest.xml
+
+          echo "=== Generated Launcher Icons ==="
+          find android/app/src/main/res -name 'ic_launcher*' -type f
+
+          echo "=== Icon Image Details ==="
+          file android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+
       - name: Build APK
         working-directory: android
         run: ./gradlew assembleDebug --no-daemon
