@@ -1,0 +1,8 @@
+{
+  "appId": "com.kapeni.lola",
+  "appName": "Kapé ni Lola",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
