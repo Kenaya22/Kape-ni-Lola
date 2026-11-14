@@ -26,8 +26,17 @@ for density, size in {"mdpi":48, "hdpi":72, "xhdpi":96, "xxhdpi":144, "xxxhdpi":
 canvas = Image.new("RGBA", (1024, 1024), (0, 0, 0, 0))
 fg = image.resize((720, 720), Image.Resampling.LANCZOS)
 canvas.alpha_composite(fg, ((1024-720)//2, (1024-720)//2))
+# Remove default Capacitor foreground vectors that can override our artwork.
+for folder in ("drawable", "drawable-v24", "drawable-nodpi"):
+    old = RES / folder / "ic_launcher_foreground.xml"
+    if old.exists():
+        old.unlink()
+
 (RES / "drawable-nodpi").mkdir(parents=True, exist_ok=True)
-canvas.save(RES / "drawable-nodpi" / "ic_launcher_foreground.png", optimize=True)
+canvas.save(
+    RES / "drawable-nodpi" / "ic_launcher_foreground.png",
+    optimize=True
+)
 (RES / "values").mkdir(parents=True, exist_ok=True)
 (RES / "values" / "ic_launcher_background.xml").write_text('''<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#D65B27</color>\n</resources>\n''', encoding="utf-8")
 (RES / "mipmap-anydpi-v26").mkdir(parents=True, exist_ok=True)
