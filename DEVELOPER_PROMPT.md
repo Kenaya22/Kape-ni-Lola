@@ -9,5 +9,3 @@ Make a Loading page, the same as Kapé ni Lola's. Use my loading.jpg as the full
 ## 3. Home Page
 Make a Home page, the same as Kapé ni Lola's. Use my home.jpg as the full-screen background. Put coins and stars at the top with Settings and Exit buttons. Show my character image in the middle with a greeting bubble, and a big PLAY button. Add a bottom menu (Home, Map, Shop, Quests). Settings should have music, sound, and English/Filipino. I'll attach the images.
 
-## 4. Downloadable APK (like HNK)
-Make the game downloadable as an Android APK, the same way as HNK and Kapé ni Lola. Put the game in a www folder and wrap it with Capacitor 7. Add a GitHub Actions workflow that builds the APK on every push, uses my icon-only.png as the app icon, and uploads the APK so I can download it from the Actions tab and install it on my phone. I'll attach the icon.
