@@ -1,1 +1,13 @@
-Build a mobile game for K & A Studios called [GAME TITLE], made the same way as our game Kapé ni Lola. Use one offline HTML file (www/index.html) in a portrait phone layout, and wrap it as an Android app with Capacitor 7. It needs 3 screens. First, a K & A Studios intro: my studio.jpg as the background, my logo-studio.png popping in with a soft glow, and the line "Mga laro mula sa ating kuwento." It moves to the next screen after 3 seconds or when tapped. Second, a Loading page: my loading.jpg as the background, my logo-title.png at the top, a "Did you know?" fun-fact box and a loading bar at the bottom, then "Tap to begin". Third, a Home page: my home.jpg as the background, coins and stars at the top, Settings and Exit buttons, my character image with a greeting bubble, a big PLAY button, and a bottom menu. Support English and Filipino. Make it downloadable as an APK the same way as Kapé ni Lola: a GitHub Actions workflow that builds the APK, uses my icon-only.png as the app icon, and uploads the APK so I can download it from the Actions tab. I'll attach all the images.
+# Developer Prompts (one per request)
+
+## 1. K & A Studios Intro
+Make a K & A Studios intro screen, the same as Kapé ni Lola's. Use my studio.jpg as the full-screen background, fading in. Show my logo-studio.png in the center, popping in with a soft golden glow, with the line "Mga laro mula sa ating kuwento." below it. It goes to the Loading page after 3 seconds, or sooner if the player taps. I'll attach the images.
+
+## 2. Loading Page
+Make a Loading page, the same as Kapé ni Lola's. Use my loading.jpg as the full-screen background, with my logo-title.png popping in at the top and a short subtitle and tagline. At the bottom, show a "Did you know? / Alam mo ba?" box with a random fun fact, and a gold loading bar that fills in about 3 seconds. When the bar is full, show a blinking "Tap to begin" that opens the Home page. I'll attach the images.
+
+## 3. Home Page
+Make a Home page, the same as Kapé ni Lola's. Use my home.jpg as the full-screen background. Put coins and stars at the top with Settings and Exit buttons. Show my character image in the middle with a greeting bubble, and a big PLAY button. Add a bottom menu (Home, Map, Shop, Quests). Settings should have music, sound, and English/Filipino. I'll attach the images.
+
+## 4. Downloadable APK (like HNK)
+Make the game downloadable as an Android APK, the same way as HNK and Kapé ni Lola. Put the game in a www folder and wrap it with Capacitor 7. Add a GitHub Actions workflow that builds the APK on every push, uses my icon-only.png as the app icon, and uploads the APK so I can download it from the Actions tab and install it on my phone. I'll attach the icon.
